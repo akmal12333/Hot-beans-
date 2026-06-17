@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses | Hot Beans Web</title>
+  <link rel="stylesheet" href="mystyle.css" />
+</head>
+<body>
+ 
+ 
+      <nav class="navbar">
+        <div class="logo">Hot<span>Beans</span></div>
+        <ul>
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="contacts.html">Contacts</a></li>
+            <li><a href="jobs.html">Jobs</a></li>
+            <li><a href="apply.html">Apply Now</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li><a href="courses.html">Course</a></li>
+        </ul>
+    </nav>
+    </div>
+  </header>
+ 
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h2>Build Your Career With Us</h2>
+      <p>
+        Explore diverse IT positions that empower you to create modern web solutions, collaborate with skilled teams, and drive digital innovation.
+      </p>
+    </div>
+  </section>
+ 
+  <!-- Filter Section -->
+  <section class="filter-section">
+    <div class="container filter-box">
+      <input type="text" id="searchInput" placeholder="Search Jobs..." />
+     
+      <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="frontend">Front-End</option>
+        <option value="backend">Back-End</option>
+        <option value="design">Design</option>
+      </select>
+    </div>
+  </section>
+ 
+  <!-- Courses Section -->
+  <section class="courses-section">
+    <div class="container">
+      <h3>Available Jobs</h3>
+ 
+      <div class="courses-grid" id="coursesGrid">
+        <div class="course-card" data-category="frontend">
+          <h4>Web Developer</h4>
+          <p class="level">Beginner</p>
+          <p>
+            Builds and maintains websites and web applications.
+          </p>
+          <a href="apply.html"><button>Apply now</button></a>
+        </div>
+ 
+        <div class="course-card" data-category="frontend">
+          <h4>Front-End Developer</h4>
+          <p class="level">Beginner to Intermediate</p>
+          <p>
+            Creates the user interface and ensures a smooth user experience.
+          </p>
+          <a href="apply.html"><button>Apply now</button></a>
+        </div>
+ 
+        <div class="course-card" data-category="design">
+          <h4>Back-End Developer</h4>
+          <p class="level">Beginner</p>
+          <p>
+            Develops server-side logic, databases, and application functionality.
+          </p>
+          <a href="apply.html"><button>Apply now</button></a>
+        </div>
+ 
+        <div class="course-card" data-category="backend">
+          <h4>Full-Stack Developer</h4>
+          <p class="level">Intermediate</p>
+          <p>
+            Handles both front-end and back-end development tasks.
+          </p>
+          <a href="apply.html"><button>Apply now</button></a>
+        </div>
+ 
+        <div class="course-card" data-category="backend">
+          <h4>UI/UX Designer</h4>
+          <p class="level">Intermediate</p>
+          <p>
+            Designs website layouts and improves user experience and usability.
+          </p>
+          <a href="apply.html"><button>Apply now</button></a>
+        </div>
+ 
+        <div class="course-card" data-category="frontend">
+          <h4>Quality Assurance (QA) Tester</h4>
+          <p class="level">Intermediate</p>
+          <p>
+            Tests websites and applications to find and report bugs before release.
+          </p>
+          <a href="apply.html"><button>Apply now</button></a>
+        </div>
+      </div>
+ 
+      <p id="noResults" class="no-results">No courses found.</p>
+    </div>
+  </section>
+ 
+  <!-- CTA Section -->
+  <section class="cta">
+    <div class="container">
+      <h3>Take the Next Step in Your Career</h3>
+      <p>
+        Explore exciting opportunities and work on impactful projects that help shape the future of the web.
+      </p>
+      <a href="apply.html" class="cta-btn">Apply Now</a>
+    </div>
+  </section>
+ 
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Hot Beans Web. All rights reserved.</p>
+    </div>
+  </footer>
+ 
+  <script src="courses.js"></script>
+</body>
+</html>
